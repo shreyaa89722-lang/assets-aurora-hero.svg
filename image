@@ -1,0 +1,98 @@
+<svg width="900" height="320" viewBox="0 0 900 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="blob1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3b5bfd" stop-opacity="0.55">
+        <animate attributeName="stop-color" values="#3b5bfd;#7c3aed;#3b5bfd" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#3b5bfd" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blob2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.5">
+        <animate attributeName="stop-color" values="#ec4899;#7c3aed;#ec4899" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blob3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.45">
+        <animate attributeName="stop-color" values="#7c3aed;#3b5bfd;#ec4899;#7c3aed" dur="10s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e9d8fd"/>
+    </linearGradient>
+    <filter id="blur1" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="45"/>
+    </filter>
+    <filter id="blur2" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="1.2"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="320" rx="18" fill="#080810"/>
+
+  <!-- drifting aurora blobs -->
+  <circle cx="200" cy="120" r="190" fill="url(#blob1)" filter="url(#blur1)">
+    <animate attributeName="cx" values="200;260;150;200" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="120;160;90;120" dur="14s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="680" cy="180" r="200" fill="url(#blob2)" filter="url(#blur1)">
+    <animate attributeName="cx" values="680;610;730;680" dur="13s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="180;130;220;180" dur="11s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="450" cy="240" r="170" fill="url(#blob3)" filter="url(#blur1)">
+    <animate attributeName="cx" values="450;500;400;450" dur="15s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="240;190;270;240" dur="10s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- fine noise-like grain dots for texture -->
+  <g fill="#ffffff" opacity="0.06">
+    <circle cx="60" cy="40" r="1"/><circle cx="140" cy="90" r="1"/><circle cx="820" cy="60" r="1"/>
+    <circle cx="760" cy="250" r="1"/><circle cx="500" cy="30" r="1"/><circle cx="300" cy="270" r="1"/>
+    <circle cx="620" cy="40" r="1"/><circle cx="80" cy="250" r="1"/>
+  </g>
+
+  <!-- soft bokeh particles drifting upward -->
+  <circle cx="120" cy="280" r="3" fill="#7dd3ff" opacity="0.7" filter="url(#blur2)">
+    <animate attributeName="cy" values="300;20" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.8;0" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="320" cy="300" r="2.4" fill="#ec4899" opacity="0.7" filter="url(#blur2)">
+    <animate attributeName="cy" values="310;10" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.8;0" dur="11s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="560" cy="290" r="3" fill="#7c3aed" opacity="0.7" filter="url(#blur2)">
+    <animate attributeName="cy" values="300;15" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.8;0" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="760" cy="300" r="2.6" fill="#7dd3ff" opacity="0.7" filter="url(#blur2)">
+    <animate attributeName="cy" values="310;20" dur="8.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.8;0" dur="8.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="420" cy="300" r="2" fill="#ec4899" opacity="0.7" filter="url(#blur2)">
+    <animate attributeName="cy" values="305;25" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.8;0" dur="12s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- subtle top hairline accent -->
+  <rect x="0" y="0" width="900" height="2" fill="url(#nameGrad)" opacity="0.15"/>
+
+  <!-- name -->
+  <text x="450" y="165" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="66" font-weight="800" fill="url(#nameGrad)" letter-spacing="1">
+    Shreya
+    <animate attributeName="opacity" values="0;1" dur="1.4s" fill="freeze"/>
+  </text>
+
+  <!-- subtitle -->
+  <text x="450" y="205" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="18" font-weight="600" fill="#c9b6ea" letter-spacing="0.5">
+    Aspiring Data Engineer · Python · SQL · Pandas
+    <animate attributeName="opacity" values="0;0;1" dur="2s" fill="freeze"/>
+  </text>
+
+  <!-- small eyebrow tag -->
+  <g>
+    <rect x="380" y="60" width="140" height="26" rx="13" fill="#ffffff" opacity="0.08"/>
+    <text x="450" y="77" text-anchor="middle" font-family="Cascadia Code, monospace" font-size="12" fill="#e9d8fd" opacity="0.9">B.Tech Final Year</text>
+  </g>
+</svg>
